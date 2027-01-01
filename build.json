@@ -1,0 +1,1361 @@
+{
+ "date": "2027-01-01",
+ "claude_code": "2.1.358",
+ "count": 338,
+ "previous": "",
+ "changes": {},
+ "pages": {
+  "https://code.claude.com/docs/en/overview": {
+   "title": "Overview",
+   "hash": "64d1a57e5ace4ee2"
+  },
+  "https://code.claude.com/docs/en/quickstart": {
+   "title": "Quickstart",
+   "hash": "770a15d2bd96d3fa"
+  },
+  "https://code.claude.com/docs/en/changelog": {
+   "title": "Claude Code changelog",
+   "hash": "d6c870e20976941b"
+  },
+  "https://code.claude.com/docs/en/how-claude-code-works": {
+   "title": "How Claude Code works",
+   "hash": "5dec0024ebe18147"
+  },
+  "https://code.claude.com/docs/en/features-overview": {
+   "title": "Extend Claude Code",
+   "hash": "8f9faf2a0cc24b6a"
+  },
+  "https://code.claude.com/docs/en/claude-directory": {
+   "title": "Explore the .claude directory",
+   "hash": "886388c5852aa193"
+  },
+  "https://code.claude.com/docs/en/context-window": {
+   "title": "Explore the context window",
+   "hash": "618b146de06e4617"
+  },
+  "https://code.claude.com/docs/en/prompt-caching": {
+   "title": "How Claude Code uses prompt caching",
+   "hash": "263faa48af0a80be"
+  },
+  "https://code.claude.com/docs/en/memory": {
+   "title": "How Claude remembers your project",
+   "hash": "733fbd21fcc8dfe4"
+  },
+  "https://code.claude.com/docs/en/sessions": {
+   "title": "Manage sessions",
+   "hash": "85e1424b4451b90f"
+  },
+  "https://code.claude.com/docs/en/common-workflows": {
+   "title": "Common workflows",
+   "hash": "922930d032772b6e"
+  },
+  "https://code.claude.com/docs/en/prompt-library": {
+   "title": "Prompt library",
+   "hash": "0f7e2272a5641677"
+  },
+  "https://code.claude.com/docs/en/best-practices": {
+   "title": "Best practices for Claude Code",
+   "hash": "45b07393fa8cd919"
+  },
+  "https://code.claude.com/docs/en/platforms": {
+   "title": "Platforms and integrations",
+   "hash": "5c9f5d3910f0b4c7"
+  },
+  "https://code.claude.com/docs/en/remote-control": {
+   "title": "Continue local sessions from any device with Remote Control",
+   "hash": "fae33775a8065727"
+  },
+  "https://code.claude.com/docs/en/claude-projects": {
+   "title": "Let Claude coordinate ongoing work with Projects",
+   "hash": "b75bc5443b435932"
+  },
+  "https://code.claude.com/docs/en/mobile": {
+   "title": "Claude Code on mobile",
+   "hash": "bdd1193ead4411b3"
+  },
+  "https://code.claude.com/docs/en/chrome": {
+   "title": "Use Claude Code with Chrome",
+   "hash": "314898ee5272a73d"
+  },
+  "https://code.claude.com/docs/en/computer-use": {
+   "title": "Let Claude use your computer from the CLI",
+   "hash": "56e3f3cdcaab06cd"
+  },
+  "https://code.claude.com/docs/en/jetbrains": {
+   "title": "JetBrains IDEs",
+   "hash": "844af440810c3154"
+  },
+  "https://code.claude.com/docs/en/web-quickstart": {
+   "title": "Get started with Claude Code in the cloud",
+   "hash": "d315935b5adb5025"
+  },
+  "https://code.claude.com/docs/en/claude-code-on-the-web": {
+   "title": "Use Claude Code in the cloud",
+   "hash": "3472b52dc66f6387"
+  },
+  "https://code.claude.com/docs/en/share-sessions": {
+   "title": "Share a cloud or Remote Control session",
+   "hash": "67de74024efb19f3"
+  },
+  "https://code.claude.com/docs/en/routines": {
+   "title": "Automate work with scheduled tasks",
+   "hash": "21d448b68727ab29"
+  },
+  "https://code.claude.com/docs/en/desktop-quickstart": {
+   "title": "Get started with the desktop app",
+   "hash": "7670851d55a591b7"
+  },
+  "https://code.claude.com/docs/en/desktop": {
+   "title": "Desktop application",
+   "hash": "48e4a69be390d6d7"
+  },
+  "https://code.claude.com/docs/en/desktop-ssh": {
+   "title": "SSH sessions in Claude Desktop",
+   "hash": "813d4bf3be58d497"
+  },
+  "https://code.claude.com/docs/en/desktop-ssh-troubleshooting": {
+   "title": "Troubleshoot SSH sessions in Claude Desktop",
+   "hash": "0f8c1074d1168280"
+  },
+  "https://code.claude.com/docs/en/desktop-linux": {
+   "title": "Claude Desktop on Linux (beta)",
+   "hash": "2376f79be4407366"
+  },
+  "https://code.claude.com/docs/en/desktop-wsl": {
+   "title": "Claude Code Desktop in WSL",
+   "hash": "1c1dc72d14821de5"
+  },
+  "https://code.claude.com/docs/en/desktop-scheduled-tasks": {
+   "title": "Schedule recurring tasks in Claude Code Desktop",
+   "hash": "54146c69b9d57f7b"
+  },
+  "https://code.claude.com/docs/en/desktop-ios-simulator": {
+   "title": "Test iOS apps in the simulator",
+   "hash": "9331ec752d7e7c77"
+  },
+  "https://code.claude.com/docs/en/vs-code": {
+   "title": "Use Claude Code in VS Code",
+   "hash": "2d4de7fdd91f7229"
+  },
+  "https://code.claude.com/docs/en/vs-code-guide": {
+   "title": "Use the VS Code extension",
+   "hash": "0f9e1c993627d214"
+  },
+  "https://code.claude.com/docs/en/vs-code-settings": {
+   "title": "VS Code extension settings and shortcuts",
+   "hash": "3bf1452b7193860c"
+  },
+  "https://code.claude.com/docs/en/vs-code-troubleshooting": {
+   "title": "Troubleshoot the VS Code extension",
+   "hash": "068fa1b391e56626"
+  },
+  "https://code.claude.com/docs/en/claude-ship": {
+   "title": "Claude Ship",
+   "hash": "2ad1d10835e7e1cb"
+  },
+  "https://code.claude.com/docs/en/github-enterprise-server": {
+   "title": "Claude Code with GitHub Enterprise Server",
+   "hash": "65c6a6bbbbf56848"
+  },
+  "https://code.claude.com/docs/en/code-review": {
+   "title": "Code Review",
+   "hash": "15785e440a13be11"
+  },
+  "https://code.claude.com/docs/en/code-review-setup": {
+   "title": "Set up Code Review",
+   "hash": "87760ea2613de243"
+  },
+  "https://code.claude.com/docs/en/code-review-customize": {
+   "title": "Customize Code Review",
+   "hash": "d6e08f47fe1691a5"
+  },
+  "https://code.claude.com/docs/en/code-review-pull-requests": {
+   "title": "Read and request reviews on a pull request",
+   "hash": "4809edef8b561640"
+  },
+  "https://code.claude.com/docs/en/code-review-costs": {
+   "title": "Code Review costs and usage",
+   "hash": "779e44df3b6004c0"
+  },
+  "https://code.claude.com/docs/en/code-review-troubleshooting": {
+   "title": "Troubleshoot Code Review",
+   "hash": "c5820a469b1f58ef"
+  },
+  "https://code.claude.com/docs/en/pr-steward": {
+   "title": "PR Steward",
+   "hash": "b0a4e476ae6b2791"
+  },
+  "https://code.claude.com/docs/en/pr-steward-setup": {
+   "title": "Set up PR Steward",
+   "hash": "9e71896618745171"
+  },
+  "https://code.claude.com/docs/en/pr-steward-pull-requests": {
+   "title": "Work with PR Steward on a pull request",
+   "hash": "9589a6e743865e51"
+  },
+  "https://code.claude.com/docs/en/pr-steward-security": {
+   "title": "What PR Steward can access",
+   "hash": "89c58304102b3b5e"
+  },
+  "https://code.claude.com/docs/en/pr-steward-troubleshooting": {
+   "title": "Troubleshoot PR Steward",
+   "hash": "0b535a7bdc999f9d"
+  },
+  "https://code.claude.com/docs/en/approvals": {
+   "title": "Claude Approvals",
+   "hash": "b07d8eea7e817d98"
+  },
+  "https://code.claude.com/docs/en/approvals-setup": {
+   "title": "Set up Claude Approvals",
+   "hash": "94e4234957b9d0be"
+  },
+  "https://code.claude.com/docs/en/approvals-pull-requests": {
+   "title": "Work with Claude Approvals on a pull request",
+   "hash": "484af9ded394e5a9"
+  },
+  "https://code.claude.com/docs/en/approvals-github-rules": {
+   "title": "Claude Approvals and your GitHub rules",
+   "hash": "ec5d317c5c6d479d"
+  },
+  "https://code.claude.com/docs/en/approvals-policy": {
+   "title": "Claude Approvals policy file reference",
+   "hash": "dcd89dc2399fb1c7"
+  },
+  "https://code.claude.com/docs/en/approvals-classifiers": {
+   "title": "Claude Approvals classifiers",
+   "hash": "3c6d69c9a18e061e"
+  },
+  "https://code.claude.com/docs/en/approvals-troubleshooting": {
+   "title": "Troubleshoot Claude Approvals",
+   "hash": "f265ec263855429c"
+  },
+  "https://code.claude.com/docs/en/ship-command": {
+   "title": "Get a pull request ready with /ship and /steward",
+   "hash": "3bb6d0d5f4f75e6b"
+  },
+  "https://code.claude.com/docs/en/ship-command-troubleshooting": {
+   "title": "Troubleshoot /ship and /steward",
+   "hash": "16a1051ab75bb94b"
+  },
+  "https://code.claude.com/docs/en/code-review-local": {
+   "title": "Review locally with /code-review",
+   "hash": "5370cfa8fd1a3233"
+  },
+  "https://code.claude.com/docs/en/eval-builder": {
+   "title": "Test and tune code review with /eval-builder",
+   "hash": "4dfc08fb48d8fe7d"
+  },
+  "https://code.claude.com/docs/en/ultrareview": {
+   "title": "Find bugs with ultrareview",
+   "hash": "09de783f9cd136bd"
+  },
+  "https://code.claude.com/docs/en/security-guidance": {
+   "title": "Catch security issues as Claude writes code",
+   "hash": "e51b1f373a000b2b"
+  },
+  "https://code.claude.com/docs/en/claude-security": {
+   "title": "Scan your codebase for vulnerabilities",
+   "hash": "c237fcdb21c85854"
+  },
+  "https://code.claude.com/docs/en/github-actions": {
+   "title": "Claude Code GitHub Actions",
+   "hash": "88ac079de66f0784"
+  },
+  "https://code.claude.com/docs/en/github-actions-cloud-providers": {
+   "title": "Use Claude Code GitHub Actions with cloud providers",
+   "hash": "5c9b9c5acc6035d4"
+  },
+  "https://code.claude.com/docs/en/gitlab-ci-cd": {
+   "title": "Claude Code GitLab CI/CD",
+   "hash": "6f736b6a66acda1c"
+  },
+  "https://code.claude.com/docs/en/agents": {
+   "title": "Run agents in parallel",
+   "hash": "6c922d072f8dd9cb"
+  },
+  "https://code.claude.com/docs/en/sub-agents": {
+   "title": "Create custom subagents",
+   "hash": "aee4c19bd45b288a"
+  },
+  "https://code.claude.com/docs/en/agent-view": {
+   "title": "Manage multiple agents with agent view",
+   "hash": "9a75e1a3446ad886"
+  },
+  "https://code.claude.com/docs/en/agent-teams": {
+   "title": "Orchestrate teams of Claude Code sessions",
+   "hash": "f738c5a90bb90d1f"
+  },
+  "https://code.claude.com/docs/en/cross-session-messaging": {
+   "title": "Message your other Claude Code sessions",
+   "hash": "fa720003c86f47d5"
+  },
+  "https://code.claude.com/docs/en/workflows": {
+   "title": "Orchestrate subagents at scale with dynamic workflows",
+   "hash": "f703ccd66226b890"
+  },
+  "https://code.claude.com/docs/en/worktrees": {
+   "title": "Run parallel sessions with worktrees",
+   "hash": "c8019c3691354cdc"
+  },
+  "https://code.claude.com/docs/en/mcp-quickstart": {
+   "title": "Connect to MCP servers",
+   "hash": "291ea77562fea049"
+  },
+  "https://code.claude.com/docs/en/mcp": {
+   "title": "Connect Claude Code to tools via MCP",
+   "hash": "35657d31bd74372f"
+  },
+  "https://code.claude.com/docs/en/skills": {
+   "title": "Extend Claude with skills",
+   "hash": "6a568683b504f1bd"
+  },
+  "https://code.claude.com/docs/en/artifacts": {
+   "title": "Share session output as artifacts",
+   "hash": "72c3e4d5be8f5c64"
+  },
+  "https://code.claude.com/docs/en/hooks-guide": {
+   "title": "Automate actions with hooks",
+   "hash": "015186d672c40b3b"
+  },
+  "https://code.claude.com/docs/en/channels": {
+   "title": "Push events into a running session with channels",
+   "hash": "e16dd3f93daa87a5"
+  },
+  "https://code.claude.com/docs/en/scheduled-tasks": {
+   "title": "Run prompts on a schedule",
+   "hash": "4e0b69f3d952b96a"
+  },
+  "https://code.claude.com/docs/en/goal": {
+   "title": "Keep Claude working toward a goal",
+   "hash": "a283ad8550d0b6df"
+  },
+  "https://code.claude.com/docs/en/headless": {
+   "title": "Run Claude Code programmatically",
+   "hash": "973ef116dca2faf4"
+  },
+  "https://code.claude.com/docs/en/deep-links": {
+   "title": "Launch sessions from links",
+   "hash": "ea99bacc7d04c258"
+  },
+  "https://code.claude.com/docs/en/large-codebases": {
+   "title": "Set up Claude Code in a monorepo or large codebase",
+   "hash": "6bf3e54cd9530c6c"
+  },
+  "https://code.claude.com/docs/en/troubleshoot-install": {
+   "title": "Troubleshoot installation and login",
+   "hash": "6f79014b04d81e14"
+  },
+  "https://code.claude.com/docs/en/troubleshooting": {
+   "title": "Troubleshooting",
+   "hash": "228d282d50763942"
+  },
+  "https://code.claude.com/docs/en/debug-your-config": {
+   "title": "Debug your configuration",
+   "hash": "9e936b614650a8d1"
+  },
+  "https://code.claude.com/docs/en/errors": {
+   "title": "Error reference",
+   "hash": "dfe88bf3a37ef6aa"
+  },
+  "https://code.claude.com/docs/en/plugins/overview": {
+   "title": "Plugins overview",
+   "hash": "5da4df420bea5639"
+  },
+  "https://code.claude.com/docs/en/plugins/install": {
+   "title": "Install and manage plugins",
+   "hash": "a86ea3d7f791a332"
+  },
+  "https://code.claude.com/docs/en/plugins/anthropic-marketplaces": {
+   "title": "Anthropic's marketplaces",
+   "hash": "cf068e4e88e4e477"
+  },
+  "https://code.claude.com/docs/en/plugins/code-intelligence": {
+   "title": "Code intelligence plugins",
+   "hash": "a823b0505c3142dd"
+  },
+  "https://code.claude.com/docs/en/plugins/security": {
+   "title": "Plugin security and trust",
+   "hash": "c8777cf360f1e47f"
+  },
+  "https://code.claude.com/docs/en/plugins/create": {
+   "title": "Create a Claude Code plugin",
+   "hash": "fa4a0c0986b1fda2"
+  },
+  "https://code.claude.com/docs/en/plugins/components": {
+   "title": "Add components to a plugin",
+   "hash": "a37f29b64dec936c"
+  },
+  "https://code.claude.com/docs/en/plugins/dependencies": {
+   "title": "Plugin dependencies",
+   "hash": "9549e77965e6e6c1"
+  },
+  "https://code.claude.com/docs/en/plugin-evals": {
+   "title": "Test plugins with evals",
+   "hash": "f68dd50e1e97c571"
+  },
+  "https://code.claude.com/docs/en/plugins/publish": {
+   "title": "Publish and distribute a plugin",
+   "hash": "cf61a2819827f337"
+  },
+  "https://code.claude.com/docs/en/plugins/measure": {
+   "title": "Measure plugin cost and usage",
+   "hash": "dd78413308f9067d"
+  },
+  "https://code.claude.com/docs/en/plugins/cli-hints": {
+   "title": "Recommend your plugin from your CLI",
+   "hash": "ed2c29a1cbe9c0b5"
+  },
+  "https://code.claude.com/docs/en/plugins/mods/overview": {
+   "title": "Mods overview",
+   "hash": "afae828779fcde3a"
+  },
+  "https://code.claude.com/docs/en/plugins/mods/create": {
+   "title": "Create a mod",
+   "hash": "ec3d196d942ccd16"
+  },
+  "https://code.claude.com/docs/en/plugins/mods/reference": {
+   "title": "Mods reference",
+   "hash": "0a794910c0210198"
+  },
+  "https://code.claude.com/docs/en/plugins/mods/interface": {
+   "title": "Draw in the interface with a mod",
+   "hash": "6bf5e9768f6249a7"
+  },
+  "https://code.claude.com/docs/en/plugins/mods/gallery": {
+   "title": "Interface gallery for mods",
+   "hash": "b97b6a469db9e31f"
+  },
+  "https://code.claude.com/docs/en/plugins/mods/events": {
+   "title": "React to events with a mod",
+   "hash": "be72161332b637b6"
+  },
+  "https://code.claude.com/docs/en/plugins/mods/api": {
+   "title": "Use the mods API",
+   "hash": "11a8236405a540d3"
+  },
+  "https://code.claude.com/docs/en/plugins/mods/test": {
+   "title": "Test a mod",
+   "hash": "351ee246689cdeac"
+  },
+  "https://code.claude.com/docs/en/plugins/mods/troubleshoot": {
+   "title": "Troubleshoot a mod",
+   "hash": "d4e3df055932ee96"
+  },
+  "https://code.claude.com/docs/en/plugins/troubleshooting": {
+   "title": "Troubleshoot plugins",
+   "hash": "78c05f048cf0d914"
+  },
+  "https://code.claude.com/docs/en/plugins/loading": {
+   "title": "Plugin loading reference",
+   "hash": "5a3f1c74f9b4a040"
+  },
+  "https://code.claude.com/docs/en/plugins/manifest-reference": {
+   "title": "Plugin manifest reference",
+   "hash": "d0ef170c1bbf6f19"
+  },
+  "https://code.claude.com/docs/en/plugins/marketplace-reference": {
+   "title": "Marketplace reference",
+   "hash": "08202891484e43c0"
+  },
+  "https://code.claude.com/docs/en/plugins/cli-reference": {
+   "title": "Plugin commands reference",
+   "hash": "78f25b03ffeb5b2f"
+  },
+  "https://code.claude.com/docs/en/setup": {
+   "title": "Advanced setup",
+   "hash": "fdffcbf57ecb8a8a"
+  },
+  "https://code.claude.com/docs/en/authentication": {
+   "title": "Authentication",
+   "hash": "bd156b287b79f473"
+  },
+  "https://code.claude.com/docs/en/auto-mode-config": {
+   "title": "Configure auto mode",
+   "hash": "3752070aec754bcc"
+  },
+  "https://code.claude.com/docs/en/devcontainer": {
+   "title": "Development containers",
+   "hash": "11b131a4e509dd1f"
+  },
+  "https://code.claude.com/docs/en/costs": {
+   "title": "Manage costs effectively",
+   "hash": "052050283f0f7892"
+  },
+  "https://code.claude.com/docs/en/security": {
+   "title": "Security",
+   "hash": "7cd91cc32513efec"
+  },
+  "https://code.claude.com/docs/en/data-usage": {
+   "title": "Data usage",
+   "hash": "b0a43734033028cc"
+  },
+  "https://code.claude.com/docs/en/settings": {
+   "title": "Settings files and precedence",
+   "hash": "3f7aeab55ff68f57"
+  },
+  "https://code.claude.com/docs/en/settings-reference": {
+   "title": "All settings",
+   "hash": "f8a6a088543dbc95"
+  },
+  "https://code.claude.com/docs/en/settings-example": {
+   "title": "Example settings files",
+   "hash": "cc1a3431bd2560cb"
+  },
+  "https://code.claude.com/docs/en/permissions": {
+   "title": "Configure permissions",
+   "hash": "af61ff44c5655c10"
+  },
+  "https://code.claude.com/docs/en/permission-modes": {
+   "title": "Choose a permission mode",
+   "hash": "b2e780b5227d7362"
+  },
+  "https://code.claude.com/docs/en/auto-mode-classifier-billing": {
+   "title": "Auto mode classifier request charges",
+   "hash": "06cee8bc0cbc71ce"
+  },
+  "https://code.claude.com/docs/en/sandbox-environments": {
+   "title": "Choose a sandbox environment",
+   "hash": "73ac70d637e963aa"
+  },
+  "https://code.claude.com/docs/en/sandboxing": {
+   "title": "Bash sandboxing overview",
+   "hash": "444090136724d136"
+  },
+  "https://code.claude.com/docs/en/sandbox-setup": {
+   "title": "Set up Bash sandboxing",
+   "hash": "77331074da1edfce"
+  },
+  "https://code.claude.com/docs/en/sandbox-reference": {
+   "title": "Bash sandboxing reference",
+   "hash": "31ba4f3c57ca82f2"
+  },
+  "https://code.claude.com/docs/en/sandbox-troubleshooting": {
+   "title": "Troubleshoot Bash sandboxing",
+   "hash": "5ebcb696caf45c91"
+  },
+  "https://code.claude.com/docs/en/cloud-environments": {
+   "title": "Configure cloud environments",
+   "hash": "58ae3afd62695cec"
+  },
+  "https://code.claude.com/docs/en/self-hosted-environments": {
+   "title": "Self-hosted environments",
+   "hash": "b7b3163dd3ff812e"
+  },
+  "https://code.claude.com/docs/en/self-hosted-environments-quickstart": {
+   "title": "Self-hosted environments quickstart",
+   "hash": "a1b851d7d15f7f21"
+  },
+  "https://code.claude.com/docs/en/self-hosted-environments-deploy": {
+   "title": "Deploy self-hosted environments to production",
+   "hash": "97f236c16f391869"
+  },
+  "https://code.claude.com/docs/en/self-hosted-environments-configuration": {
+   "title": "Customize sessions in self-hosted environments",
+   "hash": "9daa685f9c5802ce"
+  },
+  "https://code.claude.com/docs/en/self-hosted-environments-testing": {
+   "title": "Test self-hosted environments end to end",
+   "hash": "20650918e28d520c"
+  },
+  "https://code.claude.com/docs/en/self-hosted-environments-reference": {
+   "title": "Self-hosted environments reference",
+   "hash": "4b31510c29a32e72"
+  },
+  "https://code.claude.com/docs/en/self-hosted-environments-identity": {
+   "title": "Verify session identity in self-hosted environments",
+   "hash": "1f3d13b51ed4dce7"
+  },
+  "https://code.claude.com/docs/en/self-hosted-agent-proxy": {
+   "title": "Self-hosted Agent Proxy",
+   "hash": "4168fea654ba4f7d"
+  },
+  "https://code.claude.com/docs/en/self-hosted-agent-proxy-setup": {
+   "title": "Set up the self-hosted Agent Proxy",
+   "hash": "91e86baba2624fda"
+  },
+  "https://code.claude.com/docs/en/self-hosted-agent-proxy-deploy": {
+   "title": "Deploy the self-hosted Agent Proxy to production",
+   "hash": "710314c1762e6a8e"
+  },
+  "https://code.claude.com/docs/en/self-hosted-agent-proxy-credentials": {
+   "title": "Credentials for the self-hosted Agent Proxy",
+   "hash": "6f441805ceefe3de"
+  },
+  "https://code.claude.com/docs/en/self-hosted-agent-proxy-hooks": {
+   "title": "Request hooks and redaction for the self-hosted Agent Proxy",
+   "hash": "0b224ebc55b8f992"
+  },
+  "https://code.claude.com/docs/en/self-hosted-agent-proxy-data": {
+   "title": "What the self-hosted Agent Proxy sends to Anthropic",
+   "hash": "ed716ca76629bcf2"
+  },
+  "https://code.claude.com/docs/en/self-hosted-agent-proxy-troubleshooting": {
+   "title": "Update and troubleshoot the self-hosted Agent Proxy",
+   "hash": "162df867a1ca69fb"
+  },
+  "https://code.claude.com/docs/en/self-hosted-agent-proxy-reference": {
+   "title": "Self-hosted Agent Proxy reference",
+   "hash": "5bb063b6127bfee0"
+  },
+  "https://code.claude.com/docs/en/model-config": {
+   "title": "Model configuration",
+   "hash": "58667f629fcae28b"
+  },
+  "https://code.claude.com/docs/en/fast-mode": {
+   "title": "Speed up responses with fast mode",
+   "hash": "b52928cd0414b485"
+  },
+  "https://code.claude.com/docs/en/advisor": {
+   "title": "Escalate hard decisions with the advisor tool",
+   "hash": "692971f5171afc84"
+  },
+  "https://code.claude.com/docs/en/code-mode": {
+   "title": "Run tool calls from code with Code Mode",
+   "hash": "d1630bebe148e266"
+  },
+  "https://code.claude.com/docs/en/output-styles": {
+   "title": "Output styles",
+   "hash": "79c6084ef91f7832"
+  },
+  "https://code.claude.com/docs/en/terminal-config": {
+   "title": "Configure your terminal for Claude Code",
+   "hash": "99673e611eb4fd2f"
+  },
+  "https://code.claude.com/docs/en/fullscreen": {
+   "title": "Fullscreen rendering",
+   "hash": "df99119f92fbdbb8"
+  },
+  "https://code.claude.com/docs/en/accessibility": {
+   "title": "Use Claude Code with a screen reader",
+   "hash": "145ab78d836cf472"
+  },
+  "https://code.claude.com/docs/en/voice-dictation": {
+   "title": "Voice dictation",
+   "hash": "357058d85d828f24"
+  },
+  "https://code.claude.com/docs/en/statusline": {
+   "title": "Customize your status line",
+   "hash": "ab4b13322fd18fdc"
+  },
+  "https://code.claude.com/docs/en/keybindings": {
+   "title": "Customize keyboard shortcuts",
+   "hash": "993e0f3728844786"
+  },
+  "https://code.claude.com/docs/en/cli-reference": {
+   "title": "CLI reference",
+   "hash": "effa23dd655baf0e"
+  },
+  "https://code.claude.com/docs/en/commands": {
+   "title": "Commands",
+   "hash": "3b151f54980e6040"
+  },
+  "https://code.claude.com/docs/en/env-vars": {
+   "title": "Environment variables",
+   "hash": "51f2dbbf7ec9da04"
+  },
+  "https://code.claude.com/docs/en/tools-reference": {
+   "title": "Tools reference",
+   "hash": "b112c2fd62c85bf9"
+  },
+  "https://code.claude.com/docs/en/interactive-mode": {
+   "title": "Interactive mode",
+   "hash": "4e3877049abee40a"
+  },
+  "https://code.claude.com/docs/en/checkpointing": {
+   "title": "Checkpointing",
+   "hash": "aea495b2e35a620c"
+  },
+  "https://code.claude.com/docs/en/hooks": {
+   "title": "Hooks reference",
+   "hash": "08f5307b19ce243e"
+  },
+  "https://code.claude.com/docs/en/channels-reference": {
+   "title": "Channels reference",
+   "hash": "ae3687cd2bf1aea5"
+  },
+  "https://code.claude.com/docs/en/glossary": {
+   "title": "Glossary",
+   "hash": "80fda2877749e8ed"
+  },
+  "https://code.claude.com/docs/en/legal-and-compliance": {
+   "title": "Legal and compliance",
+   "hash": "08ec5aae1f17dee1"
+  },
+  "https://support.claude.com/en/articles/8114491-get-started-with-claude": {
+   "title": "Get started with Claude",
+   "hash": "023aeda7bc14fccb"
+  },
+  "https://support.claude.com/en/articles/7996845-what-are-some-things-i-can-use-claude-for": {
+   "title": "What are some things I can use Claude for?",
+   "hash": "7f729da473ab275f"
+  },
+  "https://support.claude.com/en/articles/8461763-where-can-i-access-claude": {
+   "title": "Where can I access Claude?",
+   "hash": "1f09c5a02973075d"
+  },
+  "https://support.claude.com/en/articles/8114494-how-up-to-date-is-claude-s-training-data": {
+   "title": "How up-to-date is Claude's training data?",
+   "hash": "ddc4b6057c05e298"
+  },
+  "https://support.claude.com/en/articles/8114487-what-interfaces-can-i-use-to-access-claude": {
+   "title": "What interfaces can I use to access Claude?",
+   "hash": "4a82abb0fb2e8de7"
+  },
+  "https://support.claude.com/en/articles/8287232-verify-your-phone-number": {
+   "title": "Verify your phone number",
+   "hash": "3e96cf2fd24237f0"
+  },
+  "https://support.claude.com/en/articles/13189465-log-in-to-your-claude-account": {
+   "title": "Log in to your Claude account",
+   "hash": "8d8e7e2e6ffea94e"
+  },
+  "https://support.claude.com/en/articles/9015913-how-to-get-support": {
+   "title": "How to get support",
+   "hash": "f39d1c24d3c2cce1"
+  },
+  "https://support.claude.com/en/articles/8452276-how-do-i-change-the-email-address-associated-with-my-account": {
+   "title": "How do I change the email address associated with my account?",
+   "hash": "7675369dc1a7b0a3"
+  },
+  "https://support.claude.com/en/articles/8325621-i-would-like-to-input-sensitive-data-into-my-chats-with-claude-who-can-view-my-conversations": {
+   "title": "I would like to input sensitive data into my chats with Claude. Who can view my conversations?",
+   "hash": "bdb7d1180111ad6b"
+  },
+  "https://support.claude.com/en/articles/10310342-how-do-i-log-out-of-all-active-sessions": {
+   "title": "How do I log out of all active sessions?",
+   "hash": "fbb4449b4962981c"
+  },
+  "https://support.claude.com/en/articles/9450526-export-your-claude-data": {
+   "title": "Export your Claude data",
+   "hash": "d059f6b999f17c9c"
+  },
+  "https://support.claude.com/en/articles/9028421-delete-your-claude-account": {
+   "title": "Delete your Claude account",
+   "hash": "41331a4c327ef0da"
+  },
+  "https://support.claude.com/en/articles/13124001-manage-your-active-sessions": {
+   "title": "Manage your active sessions",
+   "hash": "7a1893efe1e97ab2"
+  },
+  "https://support.claude.com/en/articles/13163631-configure-session-security-settings": {
+   "title": "Configure session security settings",
+   "hash": "373368a5db9eb159"
+  },
+  "https://support.claude.com/en/articles/18927075-use-two-step-verification-by-text-message": {
+   "title": "Use two-step verification by text message",
+   "hash": "cbbd5a3ff64f77c5"
+  },
+  "https://support.claude.com/en/articles/18519800-create-a-claude-profile-and-choose-a-username": {
+   "title": "Create a Claude profile and choose a username",
+   "hash": "63546e0034506a78"
+  },
+  "https://support.claude.com/en/articles/19079089-use-your-claude-account-to-sign-in-to-other-apps": {
+   "title": "Use your Claude account to sign in to other apps",
+   "hash": "9cfb0c87e1957de7"
+  },
+  "https://support.claude.com/en/articles/8230524-delete-or-rename-a-conversation": {
+   "title": "Delete or rename a conversation",
+   "hash": "362f836eeda30e7f"
+  },
+  "https://support.claude.com/en/articles/10593882-share-and-unshare-chats": {
+   "title": "Share and unshare chats",
+   "hash": "15702ddfdaa81355"
+  },
+  "https://support.claude.com/en/articles/16762496-share-a-chat-with-specific-people": {
+   "title": "Share a chat with specific people",
+   "hash": "8fef5762687c81d3"
+  },
+  "https://support.claude.com/en/articles/16762437-public-links-for-shared-chats": {
+   "title": "Public links for shared chats",
+   "hash": "2ae8dc00054a9716"
+  },
+  "https://support.claude.com/en/articles/11817273-use-claude-s-chat-search-and-memory-to-build-on-previous-context": {
+   "title": "Use Claude’s chat search and memory to build on previous context",
+   "hash": "f0a96b29a2b7af8a"
+  },
+  "https://support.claude.com/en/articles/12123587-import-and-export-your-memory-from-claude": {
+   "title": "Import and export your memory from Claude",
+   "hash": "fb36bbf873346057"
+  },
+  "https://support.claude.com/en/articles/12260368-use-incognito-chats": {
+   "title": "Use incognito chats",
+   "hash": "1ab7b6b359cc839e"
+  },
+  "https://support.claude.com/en/articles/15363606-why-claude-switched-models-in-your-conversation-with-fable-models": {
+   "title": "Why Claude switched models in your conversation with Fable models",
+   "hash": "f33c455c7f5049be"
+  },
+  "https://support.claude.com/en/articles/16049681-why-claude-switched-models-in-your-conversation-with-opus-models": {
+   "title": "Why Claude switched models in your conversation with Opus models",
+   "hash": "2967a5280c407114"
+  },
+  "https://support.claude.com/en/articles/17161993-why-claude-switched-models-in-your-conversation-with-sonnet-models": {
+   "title": "Why Claude switched models in your conversation with Sonnet models",
+   "hash": "09c38aef7a441abf"
+  },
+  "https://support.claude.com/en/articles/17444146-claude-haiku-4-5-was-removed-from-the-model-selector": {
+   "title": "Claude Haiku 4.5 was removed from the model selector",
+   "hash": "72b78fd2e062ddb8"
+  },
+  "https://support.claude.com/en/articles/18537562-claude-sonnet-4-6-was-removed-from-the-model-selector-and-model-list": {
+   "title": "Claude Sonnet 4.6 was removed from the model selector and model list",
+   "hash": "d4aa3d2b1df62f88"
+  },
+  "https://support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them": {
+   "title": "What are artifacts and how do I use them?",
+   "hash": "df6c79b8c005743b"
+  },
+  "https://support.claude.com/en/articles/9547008-share-artifacts": {
+   "title": "Share artifacts",
+   "hash": "f764aef1a14bbb7a"
+  },
+  "https://support.claude.com/en/articles/18944521-use-explore-to-find-and-make-your-own-artifacts": {
+   "title": "Use Explore to find and make your own artifacts",
+   "hash": "ee79a9c03bc672eb"
+  },
+  "https://support.claude.com/en/articles/18516354-install-an-artifact-as-an-app": {
+   "title": "Install an artifact as an app",
+   "hash": "f2ab2d8a80e4e7ed"
+  },
+  "https://support.claude.com/en/articles/17454700-get-started-with-claude-data": {
+   "title": "Get started with Claude Data",
+   "hash": "97d9358e95ad0b3f"
+  },
+  "https://support.claude.com/en/articles/16923645-get-started-with-claude-docs": {
+   "title": "Get started with Claude Docs",
+   "hash": "dfb1d07c4a47998e"
+  },
+  "https://support.claude.com/en/articles/14604416-get-started-with-claude-design": {
+   "title": "Get started with Claude Design",
+   "hash": "0c1671b57e142bd0"
+  },
+  "https://support.claude.com/en/articles/14604397-set-up-your-design-system-in-claude-design": {
+   "title": "Set up your design system in Claude Design",
+   "hash": "9a9d2592b65de810"
+  },
+  "https://support.claude.com/en/articles/17440474-move-from-standalone-claude-design-to-claude": {
+   "title": "Move from standalone Claude Design to Claude",
+   "hash": "ffa1452abca33d55"
+  },
+  "https://support.claude.com/en/articles/11095361-when-should-i-use-web-search-extended-thinking-and-research": {
+   "title": "When should I use web search, extended thinking, and research?",
+   "hash": "1fa93630d8e39737"
+  },
+  "https://support.claude.com/en/articles/10684626-enable-and-use-web-search": {
+   "title": "Enable and use web search",
+   "hash": "d765d848723dce7c"
+  },
+  "https://support.claude.com/en/articles/11088861-use-research-on-claude": {
+   "title": "Use research on Claude",
+   "hash": "4326d96827208570"
+  },
+  "https://support.claude.com/en/articles/9002504-can-claude-produce-images": {
+   "title": "Can Claude produce images?",
+   "hash": "4fb5a37e1a24361f"
+  },
+  "https://support.claude.com/en/articles/8241126-upload-files-to-claude": {
+   "title": "Upload files to Claude",
+   "hash": "86f05975083571c7"
+  },
+  "https://support.claude.com/en/articles/12111783-create-and-edit-files-with-claude": {
+   "title": "Create and edit files with Claude",
+   "hash": "247664c59c901919"
+  },
+  "https://support.claude.com/en/articles/10366421-how-does-claude-handle-mathematical-equations-and-calculations": {
+   "title": "How does Claude handle mathematical equations and calculations?",
+   "hash": "b12cbb5c0363c79a"
+  },
+  "https://support.claude.com/en/articles/9517075-what-are-projects": {
+   "title": "What are projects?",
+   "hash": "5aa3e169ac6b596a"
+  },
+  "https://support.claude.com/en/articles/11473015-retrieval-augmented-generation-rag-for-projects": {
+   "title": "Retrieval augmented generation (RAG) for projects",
+   "hash": "1b3c121b9c338cfe"
+  },
+  "https://support.claude.com/en/articles/12512176-what-are-skills": {
+   "title": "What are skills?",
+   "hash": "6d5bcf3f2ac93ca0"
+  },
+  "https://support.claude.com/en/articles/12512180-use-skills-in-claude": {
+   "title": "Use skills in Claude",
+   "hash": "2246795ab685816c"
+  },
+  "https://support.claude.com/en/articles/12512198-how-to-create-custom-skills": {
+   "title": "How to create custom skills",
+   "hash": "db40d528233e24a9"
+  },
+  "https://support.claude.com/en/articles/13837440-use-plugins-in-claude": {
+   "title": "Use plugins in Claude",
+   "hash": "26c7b1189ca83be5"
+  },
+  "https://support.claude.com/en/articles/14328846-browse-skills-connectors-and-plugins-in-one-directory": {
+   "title": "Browse skills, connectors, and plugins in one directory",
+   "hash": "4d8cb2a7d2e0d83a"
+  },
+  "https://support.claude.com/en/articles/17740565-manage-plugins-skills-and-connectors-from-one-plugins-page": {
+   "title": "Manage plugins, skills, and connectors from one Plugins page",
+   "hash": "23488596d42e4d7a"
+  },
+  "https://support.claude.com/en/articles/12293051-use-claude-in-xcode": {
+   "title": "Use Claude in Xcode",
+   "hash": "91cf012fb84e83e3"
+  },
+  "https://support.claude.com/en/articles/12864745-use-claude-in-microsoft-foundry": {
+   "title": "Use Claude in Microsoft Foundry",
+   "hash": "35d900dff2c477b2"
+  },
+  "https://support.claude.com/en/articles/13641943-visual-and-interactive-content": {
+   "title": "Visual and interactive content",
+   "hash": "ef136d266371353a"
+  },
+  "https://support.claude.com/en/articles/13979539-custom-visuals-in-chat-and-cowork": {
+   "title": "Custom visuals in chat and Cowork",
+   "hash": "5ff12a94f90ed4a8"
+  },
+  "https://support.claude.com/en/articles/14503520-available-beta-and-research-preview-features": {
+   "title": "Available beta and research preview features",
+   "hash": "3e9be9e795d2cb63"
+  },
+  "https://support.claude.com/en/articles/15672559-see-your-monthly-recap": {
+   "title": "See your monthly recap",
+   "hash": "b1be2c7ee6c2d7b3"
+  },
+  "https://support.claude.com/en/articles/16563838-get-started-with-claude-science": {
+   "title": "Get started with Claude Science",
+   "hash": "099732e694fcc1ce"
+  },
+  "https://support.claude.com/en/articles/16951679-use-claude-in-google-docs-sheets-and-slides": {
+   "title": "Use Claude in Google Docs, Sheets, and Slides",
+   "hash": "0e9bc5b19a083acc"
+  },
+  "https://support.claude.com/en/articles/17458093-claude-docs-keyboard-shortcuts": {
+   "title": "Claude Docs keyboard shortcuts",
+   "hash": "72ad76ce93179399"
+  },
+  "https://support.claude.com/en/articles/17457950-use-artifacts-with-a-keyboard-or-screen-reader": {
+   "title": "Use artifacts with a keyboard or screen reader",
+   "hash": "b1135d021ad8e857"
+  },
+  "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet": {
+   "title": "Get started with Claude Duet",
+   "hash": "b2c5290dee726d16"
+  },
+  "https://support.claude.com/en/articles/17666484-how-to-use-link-by-stripe-with-claude-duet": {
+   "title": "How to use Link by Stripe with Claude Duet",
+   "hash": "7f6e63304289caf7"
+  },
+  "https://support.claude.com/en/articles/17666489-how-to-use-shop-pay-with-claude-duet": {
+   "title": "How to use Shop Pay with Claude Duet",
+   "hash": "658fcdb8ce96f0be"
+  },
+  "https://support.claude.com/en/articles/18324300-get-started-with-claude-sheets": {
+   "title": "Get started with Claude Sheets",
+   "hash": "a11e142b507e87ac"
+  },
+  "https://support.claude.com/en/articles/18324319-get-started-with-claude-whiteboards": {
+   "title": "Get started with Claude Whiteboards",
+   "hash": "bf468ab57c1bdb3d"
+  },
+  "https://support.claude.com/en/articles/18442783-use-the-cloud-browser-in-claude": {
+   "title": "Use the cloud browser in Claude",
+   "hash": "fff642c78677df71"
+  },
+  "https://support.claude.com/en/articles/18942477-install-and-use-claude-duet-for-mac": {
+   "title": "Install and use Claude Duet for Mac",
+   "hash": "921669340572ec76"
+  },
+  "https://support.claude.com/en/articles/19073289-save-logins-so-claude-can-sign-in-for-you": {
+   "title": "Save logins so Claude can sign in for you",
+   "hash": "c712e51b5e5c97a7"
+  },
+  "https://support.claude.com/en/articles/19151300-get-started-with-claude-3d-builds": {
+   "title": "Get started with Claude 3D Builds",
+   "hash": "22c60b70a74b0422"
+  },
+  "https://support.claude.com/en/articles/10185728-use-claude-s-personalization-features": {
+   "title": "Use Claude's personalization features",
+   "hash": "48f9c232713915da"
+  },
+  "https://support.claude.com/en/articles/8887527-customizing-your-appearance-settings": {
+   "title": "Customizing your appearance settings",
+   "hash": "910e8a93622040ef"
+  },
+  "https://support.claude.com/en/articles/18694317-get-started-with-the-new-look-in-claude": {
+   "title": "Get started with the new look in Claude",
+   "hash": "9f50f73639ca9190"
+  },
+  "https://support.claude.com/en/articles/10769299-how-to-use-claude-in-your-preferred-language": {
+   "title": "How to use Claude in your preferred language",
+   "hash": "fb747fb87631e51b"
+  },
+  "https://support.claude.com/en/articles/8664678-change-the-model-effort-and-thinking-settings": {
+   "title": "Change the model, effort, and thinking settings",
+   "hash": "aab43c946df6e008"
+  },
+  "https://support.claude.com/en/articles/15672868-set-break-reminders-and-quiet-hours": {
+   "title": "Set break reminders and quiet hours",
+   "hash": "7f7ece3438243078"
+  },
+  "https://support.claude.com/en/articles/12466728-troubleshoot-claude-error-messages": {
+   "title": "Troubleshoot Claude error messages",
+   "hash": "56d96f11c9dc940c"
+  },
+  "https://support.claude.com/en/articles/8525154-claude-is-providing-incorrect-or-misleading-responses-what-s-going-on": {
+   "title": "Claude is providing incorrect or misleading responses. What’s going on?",
+   "hash": "a208671c56957003"
+  },
+  "https://support.claude.com/en/articles/8241188-claude-is-producing-links-that-don-t-work-and-falsely-claiming-that-it-has-sent-emails-or-produced-external-documents-what-s-going-on": {
+   "title": "Claude is producing links that don’t work and falsely claiming that it has sent emails or produced external documents. What’s going on?",
+   "hash": "5818cfb8194cf8ff"
+  },
+  "https://support.claude.com/en/articles/12738598-adapt-to-new-model-personas-after-deprecations": {
+   "title": "Adapt to new model personas after deprecations",
+   "hash": "da606ee1c1c7b310"
+  },
+  "https://support.claude.com/en/articles/9797557-usage-limit-best-practices": {
+   "title": "Usage limit best practices",
+   "hash": "e265de981837ac11"
+  },
+  "https://support.claude.com/en/articles/11647753-how-do-usage-and-length-limits-work": {
+   "title": "How do usage and length limits work?",
+   "hash": "2633b9e36f33dc1c"
+  },
+  "https://support.claude.com/en/articles/15036540-use-the-claude-agent-sdk-with-your-claude-plan": {
+   "title": "Use the Claude Agent SDK with your Claude plan",
+   "hash": "1064fb32d6e35895"
+  },
+  "https://support.claude.com/en/articles/15424964-claude-fable-models-on-your-plan": {
+   "title": "Claude Fable models on your plan",
+   "hash": "59c00be6533b33de"
+  },
+  "https://support.claude.com/en/articles/17007452-what-is-a-limit-reset": {
+   "title": "What is a limit reset?",
+   "hash": "3cc151f4e243f6af"
+  },
+  "https://support.claude.com/en/articles/13345190-get-started-with-claude-cowork": {
+   "title": "Get started with Claude Cowork",
+   "hash": "a099f00e1542a7ef"
+  },
+  "https://support.claude.com/en/articles/13364135-use-claude-cowork-safely": {
+   "title": "Use Claude Cowork safely",
+   "hash": "58740cd1c8947f8f"
+  },
+  "https://support.claude.com/en/articles/15520349-use-claude-cowork-on-web-desktop-and-mobile": {
+   "title": "Use Claude Cowork on web, desktop, and mobile",
+   "hash": "f9d1801f720c0562"
+  },
+  "https://support.claude.com/en/articles/16607400-use-the-built-in-browser-in-claude-cowork": {
+   "title": "Use the built-in browser in Claude Cowork",
+   "hash": "0e401229179373f9"
+  },
+  "https://support.claude.com/en/articles/14729249-use-live-artifacts-in-claude-cowork": {
+   "title": "Use live artifacts in Claude Cowork",
+   "hash": "178d283b13cebf51"
+  },
+  "https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-claude-cowork": {
+   "title": "Schedule recurring tasks in Claude Cowork",
+   "hash": "e04dc76f8cf37a5e"
+  },
+  "https://support.claude.com/en/articles/13947068-what-happened-to-dispatch-in-claude-cowork": {
+   "title": "What happened to Dispatch in Claude Cowork",
+   "hash": "c9597d6d31060264"
+  },
+  "https://support.claude.com/en/articles/14116274-organize-your-tasks-with-projects-in-claude-cowork": {
+   "title": "Organize your tasks with projects in Claude Cowork",
+   "hash": "294e3bacf5ecd016"
+  },
+  "https://support.claude.com/en/articles/14128542-let-claude-use-your-computer-in-cowork": {
+   "title": "Let Claude use your computer in Cowork",
+   "hash": "ced476cbc0ff014a"
+  },
+  "https://support.claude.com/en/articles/16761823-claude-cowork-and-chat-are-one-claude": {
+   "title": "Claude Cowork and chat are one Claude",
+   "hash": "03a60d8233063768"
+  },
+  "https://support.claude.com/en/articles/11940350-claude-code-model-configuration": {
+   "title": "Claude Code model configuration",
+   "hash": "c7e5400e516bdb93"
+  },
+  "https://support.claude.com/en/articles/11145838-use-claude-code-with-your-pro-max-or-ultra-plan": {
+   "title": "Use Claude Code with your Pro, Max, or Ultra plan",
+   "hash": "0cc63e7644653f57"
+  },
+  "https://support.claude.com/en/articles/11932705-automated-security-reviews-in-claude-code": {
+   "title": "Automated security reviews in Claude Code",
+   "hash": "f0decf30a9d80f50"
+  },
+  "https://support.claude.com/en/articles/12304248-manage-api-key-environment-variables-in-claude-code": {
+   "title": "Manage API key environment variables in Claude Code",
+   "hash": "5d50fefe59f56982"
+  },
+  "https://support.claude.com/en/articles/12386420-claude-code-faq": {
+   "title": "Claude Code FAQ",
+   "hash": "3ffe5f489ade59b8"
+  },
+  "https://support.claude.com/en/articles/12618689-use-claude-code-in-the-cloud": {
+   "title": "Use Claude Code in the cloud",
+   "hash": "5795cec3957665b8"
+  },
+  "https://support.claude.com/en/articles/14233555-set-up-code-review-for-claude-code": {
+   "title": "Set up Code Review for Claude Code",
+   "hash": "f52d23b7c63ccfb2"
+  },
+  "https://support.claude.com/en/articles/15924927-use-claude-code-cli-with-a-screen-reader": {
+   "title": "Use Claude Code CLI with a screen reader",
+   "hash": "017ebfa2955a9451"
+  },
+  "https://support.claude.com/en/articles/14552382-your-first-day-in-claude-code": {
+   "title": "Your first day in Claude Code",
+   "hash": "b83fdb6bdb5fdf21"
+  },
+  "https://support.claude.com/en/articles/14552983-models-usage-and-limits-in-claude-code": {
+   "title": "Models, usage, and limits in Claude Code",
+   "hash": "e39d2ee4deb89dbd"
+  },
+  "https://support.claude.com/en/articles/14552646-troubleshoot-claude-code-installation-and-authentication": {
+   "title": "Troubleshoot Claude Code installation and authentication",
+   "hash": "56b20b19c07e4484"
+  },
+  "https://support.claude.com/en/articles/14553240-give-claude-context-claude-md-and-better-prompts": {
+   "title": "Give Claude context: CLAUDE.md and better prompts",
+   "hash": "a3fcdf81e803019d"
+  },
+  "https://support.claude.com/en/articles/14553413-claude-code-cheatsheet": {
+   "title": "Claude Code cheatsheet",
+   "hash": "073bc6c4210f7856"
+  },
+  "https://support.claude.com/en/articles/14554922-claude-code-user-faq": {
+   "title": "Claude Code user FAQ",
+   "hash": "91e37f08abd1cee6"
+  },
+  "https://support.claude.com/en/articles/14554000-claude-code-power-user-tips": {
+   "title": "Claude Code power user tips",
+   "hash": "eb6cabbff58ba381"
+  },
+  "https://support.claude.com/en/articles/14553517-claude-code-common-developer-use-cases": {
+   "title": "Claude Code: Common developer use cases",
+   "hash": "935ec4235f1bab11"
+  },
+  "https://support.claude.com/en/articles/10065433-install-claude-desktop": {
+   "title": "Install Claude Desktop",
+   "hash": "c8381490ccf050d6"
+  },
+  "https://support.claude.com/en/articles/12622703-deploy-claude-desktop-for-windows": {
+   "title": "Deploy Claude Desktop for Windows",
+   "hash": "689f7e8ce3d18013"
+  },
+  "https://support.claude.com/en/articles/12611117-deploy-claude-desktop-for-macos": {
+   "title": "Deploy Claude Desktop for macOS",
+   "hash": "763a08451dc2a3e6"
+  },
+  "https://support.claude.com/en/articles/12622667-enterprise-configuration-for-claude-desktop": {
+   "title": "Enterprise configuration for Claude Desktop",
+   "hash": "69d5d6eb0bc68cbb"
+  },
+  "https://support.claude.com/en/articles/12626668-use-quick-entry-with-claude-desktop-on-mac": {
+   "title": "Use quick entry with Claude Desktop on Mac",
+   "hash": "69b0fca74aceecba"
+  },
+  "https://support.claude.com/en/articles/14729294-open-claude-desktop-with-a-link": {
+   "title": "Open Claude Desktop with a link",
+   "hash": "a0bc7aad90ed3732"
+  },
+  "https://support.claude.com/en/articles/18981055-use-quick-write-in-claude-desktop": {
+   "title": "Use quick write in Claude Desktop",
+   "hash": "245c4c6196a56438"
+  },
+  "https://support.claude.com/en/articles/12592343-enabling-and-using-the-desktop-extension-allowlist": {
+   "title": "Enabling and using the desktop extension allowlist",
+   "hash": "c639e3c9aba63218"
+  },
+  "https://support.claude.com/en/articles/12702546-deploying-enterprise-grade-mcp-servers-with-desktop-extensions": {
+   "title": "Deploying enterprise-grade MCP servers with desktop extensions",
+   "hash": "7fc2d7ed206a3cd6"
+  },
+  "https://support.claude.com/en/articles/10949351-getting-started-with-local-mcp-servers-on-claude-desktop": {
+   "title": "Getting Started with Local MCP Servers on Claude Desktop",
+   "hash": "569d28db803f5ebf"
+  },
+  "https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities": {
+   "title": "Use connectors to extend Claude's capabilities",
+   "hash": "42674881e754a208"
+  },
+  "https://support.claude.com/en/articles/11725091-when-to-use-desktop-and-web-connectors": {
+   "title": "When to use desktop and web connectors",
+   "hash": "c5eb14b6ad4f3f38"
+  },
+  "https://support.claude.com/en/articles/13730515-manage-claude-s-tool-access": {
+   "title": "Manage Claude’s tool access",
+   "hash": "808f6a818598f275"
+  },
+  "https://support.claude.com/en/articles/11596036-anthropic-connectors-directory-faq": {
+   "title": "Anthropic Connectors Directory FAQ",
+   "hash": "d5288c5d4f2b636b"
+  },
+  "https://support.claude.com/en/articles/13145358-anthropic-software-directory-policy": {
+   "title": "Anthropic Software Directory Policy",
+   "hash": "202e49ed9f5b4069"
+  },
+  "https://support.claude.com/en/articles/13145338-anthropic-software-directory-terms": {
+   "title": "Anthropic Software Directory Terms",
+   "hash": "caadf545fd0cf875"
+  },
+  "https://support.claude.com/en/articles/14730684-how-claude-suggests-connected-apps": {
+   "title": "How Claude suggests connected apps",
+   "hash": "08b7fcb0dddd2fdf"
+  },
+  "https://support.claude.com/en/articles/15537633-auto-connect-your-organization-s-apps-to-claude": {
+   "title": "Auto-connect your organization’s apps to Claude",
+   "hash": "0e988e2a7e2e7eca"
+  },
+  "https://support.claude.com/en/articles/18534325-send-files-to-connected-apps-and-save-files-from-them": {
+   "title": "Send files to connected apps and save files from them",
+   "hash": "1d029de405e5649a"
+  },
+  "https://support.claude.com/en/articles/14290952-mcp-tunnels": {
+   "title": "MCP tunnels",
+   "hash": "ddf9a0aa33565f8d"
+  },
+  "https://support.claude.com/en/articles/19079180-let-people-sign-in-to-your-app-with-claude": {
+   "title": "Let people sign in to your app with Claude",
+   "hash": "3530b58d7bac5099"
+  },
+  "https://support.claude.com/en/articles/10166901-use-google-workspace-connectors": {
+   "title": "Use Google Workspace connectors",
+   "hash": "d66fa21bea85452e"
+  },
+  "https://support.claude.com/en/articles/10167454-use-the-github-integration": {
+   "title": "Use the GitHub integration",
+   "hash": "57f1a570333f392d"
+  },
+  "https://support.claude.com/en/articles/15183774-connect-to-microsoft-365": {
+   "title": "Connect to Microsoft 365",
+   "hash": "615bdeda407f7b44"
+  },
+  "https://support.claude.com/en/articles/12542951-set-up-the-microsoft-365-connector": {
+   "title": "Set up the Microsoft 365 connector",
+   "hash": "bc4f715ec1af20cc"
+  },
+  "https://support.claude.com/en/articles/18549037-block-files-and-email-from-claude-by-sensitivity-label": {
+   "title": "Block files and email from Claude by sensitivity label",
+   "hash": "3e647eacfa6b757b"
+  },
+  "https://support.claude.com/en/articles/12684923-microsoft-365-connector-security-guide": {
+   "title": "Microsoft 365 connector security guide",
+   "hash": "2ec0257181ff7151"
+  },
+  "https://support.claude.com/en/articles/13454812-use-interactive-connectors-in-claude": {
+   "title": "Use interactive connectors in Claude",
+   "hash": "9296b950f2e34c2f"
+  },
+  "https://support.claude.com/en/articles/15936181-get-started-with-1password-for-claude": {
+   "title": "Get started with 1Password for Claude",
+   "hash": "161058a0d0b6075c"
+  },
+  "https://support.claude.com/en/articles/18185620-use-personal-finance-in-claude": {
+   "title": "Use Personal Finance in Claude",
+   "hash": "6362ff891a3e50c2"
+  },
+  "https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp": {
+   "title": "Get started with custom connectors using remote MCP",
+   "hash": "e27c17d08bb65e93"
+  },
+  "https://support.claude.com/en/articles/12012173-get-started-with-claude-in-chrome": {
+   "title": "Get started with Claude in Chrome",
+   "hash": "4c0a0b31187995b1"
+  },
+  "https://support.claude.com/en/articles/12902446-claude-in-chrome-permissions-guide": {
+   "title": "Claude in Chrome permissions guide",
+   "hash": "888712b776c69054"
+  },
+  "https://support.claude.com/en/articles/12902428-use-claude-in-chrome-safely": {
+   "title": "Use Claude in Chrome safely",
+   "hash": "50105f39f5b7436b"
+  },
+  "https://support.claude.com/en/articles/13065128-claude-in-chrome-admin-controls": {
+   "title": "Claude in Chrome admin controls",
+   "hash": "4a7bc52d5c5a8929"
+  },
+  "https://support.claude.com/en/articles/12902405-claude-in-chrome-troubleshooting": {
+   "title": "Claude in Chrome troubleshooting",
+   "hash": "8e5bf7e982e020a3"
+  },
+  "https://support.claude.com/en/articles/8106465-our-approach-to-user-safety": {
+   "title": "Our Approach to User Safety",
+   "hash": "74057fdd02a50168"
+  },
+  "https://support.claude.com/en/articles/9528712-exceptions-to-our-usage-policy": {
+   "title": "Exceptions to our Usage Policy",
+   "hash": "454a7db225f2ee44"
+  },
+  "https://support.claude.com/en/articles/8241253-safeguards-warnings-and-appeals": {
+   "title": "Safeguards warnings and appeals",
+   "hash": "10c4e9ae0f1db7f3"
+  },
+  "https://support.claude.com/en/articles/9199617-api-safeguards-tools": {
+   "title": "API Safeguards Tools",
+   "hash": "cc4b3b4069a8f80d"
+  },
+  "https://support.claude.com/en/articles/9035075-law-enforcement-requests": {
+   "title": "Law Enforcement Requests",
+   "hash": "c8dbe4d119563789"
+  },
+  "https://support.claude.com/en/articles/9307344-responsible-use-of-anthropic-s-models-guidelines-for-organizations-serving-minors": {
+   "title": "Responsible Use of Anthropic's Models: Guidelines for Organizations Serving Minors",
+   "hash": "6307fa665b1bd25f"
+  },
+  "https://support.claude.com/en/articles/7996906-report-block-and-remove-content-from-claude": {
+   "title": "Report, block, and remove content from Claude",
+   "hash": "fd95328e91ffef8d"
+  },
+  "https://support.claude.com/en/articles/9020328-csam-detection-and-reporting": {
+   "title": "CSAM Detection and Reporting",
+   "hash": "b243b6ee85fb2079"
+  },
+  "https://support.claude.com/en/articles/11427875-public-vulnerability-reporting": {
+   "title": "Public vulnerability reporting",
+   "hash": "0d519d56ab7c75aa"
+  },
+  "https://support.claude.com/en/articles/12005017-using-agents-according-to-our-usage-policy": {
+   "title": "Using Agents According to Our Usage Policy",
+   "hash": "7e5bdbd61eac6af1"
+  },
+  "https://support.claude.com/en/articles/12109679-creating-a-new-account-after-deletion": {
+   "title": "Creating a new account after deletion",
+   "hash": "6b44e50d0b79941f"
+  },
+  "https://support.claude.com/en/articles/12119250-model-safety-bug-bounty-program": {
+   "title": "Model Safety Bug Bounty Program",
+   "hash": "065437b27620c646"
+  },
+  "https://support.claude.com/en/articles/13171706-crisis-helpline-support-in-claude": {
+   "title": "Crisis Helpline Support in Claude",
+   "hash": "e5379cfea4667a06"
+  },
+  "https://support.claude.com/en/articles/14328960-identity-verification-on-claude": {
+   "title": "Identity verification on Claude",
+   "hash": "7681308ff0633a3f"
+  },
+  "https://support.claude.com/en/articles/14604842-cyber-verification-program": {
+   "title": "Cyber Verification Program",
+   "hash": "7d11440467e395e3"
+  },
+  "https://support.claude.com/en/articles/15171100-age-assurance-on-claude": {
+   "title": "Age assurance on Claude",
+   "hash": "113b8a74c8c71961"
+  },
+  "https://support.claude.com/en/articles/15591275-child-safety-guidance-for-developers": {
+   "title": "Child safety guidance for developers",
+   "hash": "edfaa8c983a66f7d"
+  },
+  "https://support.claude.com/en/articles/17202708-cyber-verification-program-security-requirements": {
+   "title": "Cyber Verification Program Security Requirements",
+   "hash": "cfe9b13a5a8610d5"
+  },
+  "https://support.claude.com/en/articles/18991323-anthropic-cyber-defender-program-requirements": {
+   "title": "Anthropic Cyber Defender Program Requirements",
+   "hash": "ff5f1948429c07fd"
+  }
+ }
+}

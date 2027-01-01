@@ -1,0 +1,35 @@
+# GitHub: builds the skill every week, and publishes it if the docs changed.
+# What it does and when is in ci.py. Forgejo hosts have their own file in .forgejo/workflows.
+name: Update skill
+
+on:
+  schedule:
+    - cron: "41 5 * * 1"
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: skill
+  cancel-in-progress: false
+
+jobs:
+  update:
+    # Set the repository variable PRIMARY to false to stop this host from building.
+    if: vars.PRIMARY != 'false'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0 # the tags are needed for comparing
+          persist-credentials: false
+      # This step handles text from another project, so it gets no token.
+      - name: Build
+        run: python3 ci.py update
+      - name: Push and release
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 ci.py publish

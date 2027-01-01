@@ -1,0 +1,9 @@
+# Claude in Chrome
+
+The pages in docs/apps-claude-in-chrome.md. Each line: lines | offset | chars | title: what it covers.
+
+- 1,215 | 0 | 15734 | Get started with Claude in Chrome: Claude in Chrome is a browser extension that allows Claude to read, click, and navigate websites alongside you. You can launch Claude in Chrome tasks...
+- 218,360 | 15736 | 8795 | Claude in Chrome permissions guide: This guide explains how to control what Claude can access and do when using Claude in Chrome. Understanding permissions helps you balance...
+- 363,547 | 24533 | 12718 | Use Claude in Chrome safely: This article explains the risks of using Claude in Chrome and provides best practices for protecting yourself and your data.
+- 550,686 | 37253 | 11941 | Claude in Chrome admin controls: This article explains how Team and Enterprise owners can manage Claude in Chrome for their organization. Claude in Chrome is a browser extension that...
+- 689,791 | 49196 | 4798 | Claude in Chrome troubleshooting: This article helps you resolve common issues with Claude in Chrome and explains how to provide feedback.

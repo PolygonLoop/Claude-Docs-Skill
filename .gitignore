@@ -1,0 +1,6 @@
+_ci_tmp/
+_build_tmp/
+__pycache__/
+/dist/
+*.tar.gz
+*.skill

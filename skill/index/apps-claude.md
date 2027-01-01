@@ -1,0 +1,92 @@
+# Claude
+
+The pages in docs/apps-claude.md. Each line: lines | offset | chars | title: what it covers.
+
+- 1,95 | 0 | 5022 | Get started with Claude
+- 98,116 | 5024 | 1422 | What are some things I can use Claude for?
+- 119,477 | 6448 | 2424 | Where can I access Claude?
+- 480,520 | 8874 | 1554 | How up-to-date is Claude's training data?
+- 523,537 | 10430 | 565 | What interfaces can I use to access Claude?
+- 540,588 | 10997 | 3976 | Verify your phone number
+- 591,719 | 14975 | 8734 | Log in to your Claude account
+- 722,916 | 23711 | 9179 | How to get support
+- 919,953 | 32892 | 2688 | How do I change the email address associated with my account?
+- 956,996 | 35582 | 2770 | I would like to input sensitive data into my chats with Claude. Who can view my conversations?
+- 999,1051 | 38354 | 2784 | How do I log out of all active sessions?
+- 1054,1122 | 41140 | 6319 | Export your Claude data
+- 1125,1199 | 47461 | 5173 | Delete your Claude account
+- 1202,1268 | 52636 | 2869 | Manage your active sessions
+- 1271,1327 | 55507 | 2932 | Configure session security settings
+- 1330,1434 | 58441 | 5718 | Use two-step verification by text message
+- 1437,1737 | 64161 | 21656 | Create a Claude profile and choose a username
+- 1740,1914 | 85819 | 8916 | Use your Claude account to sign in to other apps
+- 1917,1997 | 94737 | 4096 | Delete or rename a conversation
+- 2000,2054 | 98835 | 5032 | Share and unshare chats
+- 2057,2171 | 103869 | 6816 | Share a chat with specific people
+- 2174,2230 | 110687 | 3937 | Public links for shared chats
+- 2233,2669 | 114626 | 33387 | Use Claude’s chat search and memory to build on previous context
+- 2672,2768 | 148015 | 9531 | Import and export your memory from Claude
+- 2771,2851 | 157548 | 4306 | Use incognito chats
+- 2854,2963 | 161856 | 9859 | Why Claude switched models in your conversation with Fable models
+- 2966,3104 | 171717 | 11591 | Why Claude switched models in your conversation with Opus models
+- 3107,3239 | 183310 | 10341 | Why Claude switched models in your conversation with Sonnet models
+- 3242,3276 | 193653 | 1677 | Claude Haiku 4.5 was removed from the model selector
+- 3279,3337 | 195332 | 2641 | Claude Sonnet 4.6 was removed from the model selector and model list
+- 3340,3629 | 197975 | 28564 | What are artifacts and how do I use them?
+- 3632,3900 | 226541 | 23085 | Share artifacts
+- 3903,4127 | 249628 | 14606 | Use Explore to find and make your own artifacts
+- 4130,4258 | 264236 | 9014 | Install an artifact as an app
+- 4261,4407 | 273252 | 8954 | Get started with Claude Data
+- 4410,4654 | 282208 | 15221 | Get started with Claude Docs
+- 4657,4938 | 297431 | 20042 | Get started with Claude Design
+- 4941,5033 | 317475 | 5595 | Set up your design system in Claude Design
+- 5036,5393 | 323072 | 26886 | Move from standalone Claude Design to Claude
+- 5396,5428 | 349960 | 2885 | When should I use web search, extended thinking, and research?
+- 5431,5561 | 352847 | 6762 | Enable and use web search
+- 5564,5606 | 359611 | 3222 | Use research on Claude
+- 5609,5617 | 362835 | 819 | Can Claude produce images?
+- 5620,5734 | 363656 | 3647 | Upload files to Claude
+- 5737,6046 | 367305 | 18321 | Create and edit files with Claude
+- 6049,6053 | 385628 | 378 | How does Claude handle mathematical equations and calculations?
+- 6056,6147 | 386008 | 7185 | What are projects?
+- 6150,6240 | 393195 | 4278 | Retrieval augmented generation (RAG) for projects
+- 6243,6341 | 397475 | 6021 | What are skills?
+- 6344,6652 | 403498 | 20190 | Use skills in Claude
+- 6655,6917 | 423690 | 11765 | How to create custom skills
+- 6920,7128 | 435457 | 15181 | Use plugins in Claude
+- 7131,7173 | 450640 | 3935 | Browse skills, connectors, and plugins in one directory
+- 7176,7262 | 454577 | 4859 | Manage plugins, skills, and connectors from one Plugins page
+- 7265,7305 | 459438 | 1664 | Use Claude in Xcode
+- 7308,7324 | 461104 | 1668 | Use Claude in Microsoft Foundry
+- 7327,7431 | 462774 | 5650 | Visual and interactive content
+- 7434,7508 | 468426 | 4554 | Custom visuals in chat and Cowork
+- 7511,7575 | 472982 | 6583 | Available beta and research preview features
+- 7578,7760 | 479567 | 14532 | See your monthly recap
+- 7763,7773 | 494101 | 1299 | Get started with Claude Science
+- 7776,8124 | 495402 | 23933 | Use Claude in Google Docs, Sheets, and Slides
+- 8127,8274 | 519337 | 15603 | Claude Docs keyboard shortcuts
+- 8277,8438 | 534942 | 11169 | Use artifacts with a keyboard or screen reader
+- 8441,9045 | 546113 | 21546 | Get started with Claude Duet
+- 9048,9140 | 567661 | 7543 | How to use Link by Stripe with Claude Duet
+- 9143,9223 | 575206 | 3565 | How to use Shop Pay with Claude Duet
+- 9226,9378 | 578773 | 10302 | Get started with Claude Sheets
+- 9381,9459 | 589077 | 5990 | Get started with Claude Whiteboards
+- 9462,9534 | 595069 | 4948 | Use the cloud browser in Claude
+- 9537,9703 | 600019 | 11124 | Install and use Claude Duet for Mac
+- 9706,9865 | 611145 | 10281 | Save logins so Claude can sign in for you
+- 9868,9983 | 621428 | 6690 | Get started with Claude 3D Builds
+- 9986,10064 | 628120 | 3135 | Use Claude's personalization features
+- 10067,10089 | 631257 | 1234 | Customizing your appearance settings
+- 10092,10171 | 632493 | 6776 | Get started with the new look in Claude
+- 10174,10220 | 639271 | 1248 | How to use Claude in your preferred language
+- 10223,10345 | 640521 | 6667 | Change the model, effort, and thinking settings
+- 10348,10382 | 647190 | 2661 | Set break reminders and quiet hours
+- 10385,10449 | 649853 | 5290 | Troubleshoot Claude error messages
+- 10452,10466 | 655145 | 1734 | Claude is providing incorrect or misleading responses. What’s going on?
+- 10469,10475 | 656881 | 870 | Claude is producing links that don’t work and falsely claiming that it has sent emails or produced external documents. What’s going on?
+- 10478,10500 | 657753 | 3724 | Adapt to new model personas after deprecations
+- 10503,10661 | 661479 | 7287 | Usage limit best practices
+- 10664,10762 | 668768 | 9334 | How do usage and length limits work?
+- 10765,10771 | 678104 | 859 | Use the Claude Agent SDK with your Claude plan
+- 10774,10856 | 678965 | 6516 | Claude Fable models on your plan
+- 10859,10899 | 685483 | 2409 | What is a limit reset?

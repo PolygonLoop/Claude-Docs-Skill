@@ -1,0 +1,73 @@
+# What the skill leaves out. One rule per line; text after # is a comment.
+#   code group: <group> > <subgroup>     a group of the Claude Code docs, with its subgroups
+#   code page: <page>                    the end of its address, after /docs/en/
+#   apps group: <section>                a section of the help center
+#   apps page: <number>                  the number in the article address
+# Run "python3 build.py --list" to see the names. New pages are included unless a rule covers them.
+
+# ---- Claude Code
+
+code group: Agent SDK
+code group: Administration > Gateways
+code group: Plugins > Run a marketplace
+code group: Plugins > Manage plugins for your organization
+
+# company rollout, cloud providers, compliance
+code page: admin-setup                                        # Set up Claude Code for your organization
+code page: managed-settings                                   # Deploy managed settings
+code page: server-managed-settings                            # Configure server-managed settings
+code page: managed-mcp                                        # Control MCP server access for your organization
+code page: sandbox-admin-config                               # Require Bash sandboxing for your organization
+code page: third-party-integrations                           # Enterprise deployment overview
+code page: feature-availability                               # Feature availability
+code page: amazon-bedrock                                     # Claude Code on Amazon Bedrock
+code page: claude-platform-on-aws                             # Claude Code on Claude Platform on AWS
+code page: claude-models-on-google-cloud-anthropic-managed    # Claude Code with Claude Models on Google Cloud (Anthropic managed)
+code page: google-vertex-ai                                   # Claude Code on Google Cloud's Agent Platform
+code page: microsoft-foundry                                  # Claude Code on Microsoft Foundry
+code page: network-config                                     # Enterprise network configuration
+code page: corporate-launcher                                 # Run Claude Code behind a corporate launcher
+code page: monitoring-usage                                   # Monitoring
+code page: analytics                                          # Track team usage with analytics
+code page: zero-data-retention                                # Zero data retention
+code page: hipaa-setup                                        # Set up Claude Code for a HIPAA-ready organization
+code page: desktop-ssh-admin                                  # Manage SSH sessions for your organization
+
+# the site returns website code instead of text for these two
+code page: champion-kit
+code page: claude-tag
+
+# ---- Claude apps (help center)
+
+apps group: Pro, Max, and Ultra plans
+apps group: Team and Enterprise plans
+apps group: Claude Mobile apps
+apps group: Claude for Education
+apps group: Amazon Bedrock
+apps group: Identity management (SSO, JIT, SCIM)
+apps group: Claude API and Console
+apps group: Privacy and legal
+
+# promotions, billing, company products
+apps page: 11107691     # Why is a coupon or promotion not available for my account?
+apps page: 13047024     # How to get support for Claude for Government
+apps page: 11408405     # Claude 4 Invite Contest
+apps page: 17506494     # Claude Fable 5.2 launch offers
+apps page: 19096155     # Holiday 2026 usage promotion
+apps page: 16952186     # Use Salesforce in Claude
+apps page: 16952184     # Set up Salesforce in Claude for your organization
+apps page: 18795823     # Use Intuit QuickBooks in Claude
+apps page: 14246112     # Buy usage bundles
+apps page: 12938627     # How to gift a Claude subscription
+apps page: 12938695     # How to redeem a Claude gift subscription
+apps page: 12997130     # Understanding your billing address and tax calculation
+apps page: 14051822     # Notice regarding consumption tax (JCT) for Japanese customers
+
+# Cowork and Claude Code for companies
+apps page: 13455879     # Use Claude Cowork on Team and Enterprise plans
+apps page: 16635803     # Set up browser use in Claude Cowork for Team and Enterprise plans
+apps page: 14477985     # Monitor Claude Cowork activity with OpenTelemetry
+apps page: 11845131     # Use Claude Code with your Team or Enterprise plan
+apps page: 12157520     # Claude Code usage analytics
+apps page: 14555877     # Claude Code communications kit
+apps page: 14555399     # Claude Code champion kit

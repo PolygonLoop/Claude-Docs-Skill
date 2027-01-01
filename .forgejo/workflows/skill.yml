@@ -1,0 +1,45 @@
+# Forgejo Actions. The runner labels are Codeberg's; change them for another host. Forgejo ignores .github/workflows because this folder exists.
+# Normally GitHub builds and this host only turns each tag you push into a release.
+# To build here instead, set the repository variable PRIMARY to true, and to false on GitHub.
+name: Update skill
+
+on:
+  push:
+    tags: ["20*"]
+  schedule:
+    - cron: "41 5 * * 1"
+  workflow_dispatch:
+
+concurrency:
+  group: skill-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  release:
+    if: github.event_name == 'push'
+    runs-on: codeberg-tiny
+    steps:
+      - uses: https://data.forgejo.org/actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0 # the tags are needed for comparing
+          persist-credentials: false
+      - name: Release this tag
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 ci.py release
+
+  update:
+    if: github.event_name != 'push' && vars.PRIMARY == 'true'
+    runs-on: codeberg-small
+    steps:
+      - uses: https://data.forgejo.org/actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0 # the tags are needed for comparing
+          persist-credentials: false
+      # This step handles text from another project, so it gets no token.
+      - name: Build
+        run: python3 ci.py update
+      - name: Push and release
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 ci.py publish
